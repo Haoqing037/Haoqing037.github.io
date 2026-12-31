@@ -1,212 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Haoqing Wang</title>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="author" content="Haoqing Wang">
-<meta name="description" content="Haoqing Wang, Statistics and Computer Science student at UIUC. Software, data, and computer vision projects.">
+<title>Haoqing Wang</title>
+<meta name="description" content="Haoqing Wang studies statistics and computer science at UIUC, builds software, and co-founded Batterday.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;700&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#0f1412;--up:#18201c;--line:#2d3832;--ink:#eff2ec;--dim:#a9b4ac;--hot:#ff7d5c}
+:root{--wall:#d3d6cf;--floor:#e9ebe6;--ink:#15181a;--soft:#4b524e;--denim:#23538f}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Schibsted Grotesk',system-ui,sans-serif;overflow-x:clip}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit;text-decoration-color:var(--hot);text-underline-offset:4px;text-decoration-thickness:2px}
-a:hover{color:var(--hot)}
-:focus-visible{outline:2px solid var(--hot);outline-offset:3px;border-radius:4px}
-h1,h2,h3,p{margin:0}
-h1{font-size:clamp(38px,5vw,62px);line-height:1.04;letter-spacing:-.025em;font-weight:700;text-wrap:balance}
-h2{font-size:clamp(32px,4vw,48px);line-height:1.08;letter-spacing:-.02em;font-weight:700;text-wrap:balance}
-h3{font-size:22px;line-height:1.25;font-weight:700}
-.w{max-width:1240px;margin:auto;padding-inline:max(5vw,20px)}
-.dim{color:var(--dim)}
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav .w{display:flex;align-items:center;gap:4px 28px;height:60px}
-nav b{margin-right:auto}
-nav a{text-decoration:none;padding:10px 0}
-.hero{padding-block:clamp(36px,5vw,72px) clamp(32px,4vw,56px)}
-.hero .w{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(32px,4vw,56px) clamp(32px,6vw,88px);align-items:center}
-.me{display:grid;gap:28px}.me h1{font-size:clamp(52px,8vw,108px);line-height:.96;letter-spacing:-.035em}
-.me p{font-size:clamp(19px,1.8vw,23px);line-height:1.45;max-width:32em}
-.hero img{width:100%;max-height:560px;object-fit:cover;object-position:50% 20%;border-radius:14px;animation:reveal .9s cubic-bezier(.2,.7,.2,1)}
-@keyframes reveal{from{clip-path:inset(100% 0 0 0 round 14px)}to{clip-path:inset(0 0 0 0 round 14px)}}
-.now{grid-column:1/-1;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px 36px;border-top:1px solid var(--line);padding-top:28px}
-.now dt{color:var(--hot);margin-bottom:4px}.now dd{color:var(--ink)}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1px solid #56645b;border-radius:8px;text-decoration:none;font-weight:500;background:var(--bg)}
-.btn:hover{border-color:var(--hot)}
-.btn.main{background:var(--hot);border-color:var(--hot);color:#1b0d08}
-.btn.main:hover{background:#ff9378;color:#1b0d08}
-section{padding-block:clamp(56px,8vw,112px)}
-section h2{margin-bottom:clamp(28px,4vw,48px)}
-.card{background:var(--up);border-radius:14px;overflow:hidden}
-.pad{padding:clamp(20px,3vw,36px)}
-.stack{display:grid;gap:12px;align-content:start}
-.rig{display:grid;grid-template-rows:auto 1fr auto;background:#0b100d}
-#fig{width:100%;height:100%;min-height:300px;display:block;cursor:grab;touch-action:pan-y}#fig:active{cursor:grabbing}
-.views{display:flex;flex-wrap:wrap;gap:8px;padding:16px 16px 0}
-.views button,.track button{font:inherit;font-size:14px;color:var(--ink);background:var(--up);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:0 12px;cursor:pointer}
-.views button:hover,.track button:hover{border-color:var(--hot)}
-.ctl{display:flex;align-items:end;gap:16px;padding:0 16px 14px}
-button.btn{font:inherit;font-weight:500;color:inherit;cursor:pointer;width:84px;justify-content:center;padding:0;flex:none}
+body{margin:0;background:var(--floor);color:var(--ink);font:19px/1.5 'Cabin',system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(40px,4.6vw,60px);line-height:1.05;letter-spacing:-.02em}
+h2{font-size:clamp(28px,2.8vw,36px);line-height:1.15;letter-spacing:-.015em}
+a{color:var(--denim);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--denim);outline-offset:3px}
+.w{max-width:1180px;margin:auto;padding-inline:max(4vw,20px)}
+.t{display:grid;gap:18px;align-content:start;max-width:34em}
+.soft{color:var(--soft)}
+.top{background:linear-gradient(90deg,#d0d2cc,#d4d7d0 60%,#d0d3cc);overflow:hidden}
+.top .w{display:grid;grid-template-columns:1fr 1.05fr;gap:24px;align-items:end}
+.top .t{align-self:center;padding-block:72px}
+.top .t p{font-size:21px}
+.top img{width:118%;max-width:none;margin-top:32px;-webkit-mask:linear-gradient(90deg,#0000,#000 12% 93%,#0000),linear-gradient(#0000,#000 4%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 12% 93%,#0000),linear-gradient(#0000,#000 4%);mask-composite:intersect}
+.links{display:flex;flex-wrap:wrap;gap:4px 26px;font-weight:700}
+.links a{padding-block:8px}
+.batt{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding-block:72px}
+.swing{background:var(--wall)}
+.swing .w{padding-block:64px 72px}
+#fig{width:100%;height:520px;display:block;cursor:grab;touch-action:pan-y;margin-block:8px}#fig:active{cursor:grabbing}
+.ctl{display:flex;align-items:end;gap:24px}
 .track{flex:1}#moms{position:relative;height:44px}
-.track button{position:absolute;transform:translateX(-50%);background:none;border:0;padding:0 4px}.track button:hover{color:var(--hot)}
-.track input{width:100%;margin:0;height:32px;accent-color:var(--hot);display:block}
-.nb{white-space:nowrap}
-.small{font-size:14px;line-height:1.5}
-ul{margin:0;padding-left:20px}li+li{margin-top:8px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
-.two .card{display:grid;grid-template-rows:480px 1fr}
-.wide{margin-top:20px;display:grid;grid-template-columns:1fr 1fr}.wide .pad{align-content:center}
-.term{margin:0;padding:22px;background:#090c0b;font:14px/1.65 'JetBrains Mono',ui-monospace,monospace;white-space:pre-wrap;overflow:hidden}
-.term i{font-style:normal;color:var(--hot)}
-.syl{background:#ecefe8;color:#1c2420;padding:22px;display:flex;flex-direction:column;gap:14px;font-size:15px;line-height:1.45}
-.syl p{padding:3px 6px;margin:0 -6px;border-radius:4px;transition:background .25s}
-.syl p.on{background:#ffcbbb}
-.qs{display:flex;flex-wrap:wrap;gap:8px}
-.qs button{font:inherit;font-size:14px;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid #7f8c83;background:none;color:inherit;cursor:pointer}
-.qs button[aria-pressed=true]{background:#1c2420;color:#fff;border-color:#1c2420}
-.ans{margin-top:auto;font-weight:500;min-height:44px}
-.app{margin-top:20px;display:grid;grid-template-columns:1fr 2fr;gap:12px 40px}
-.bat{position:relative;padding:0;min-height:clamp(640px,54vw,900px);display:grid;align-items:center;background:#1a1712 url(images/batterday-scene.jpg) 0 69%/110% auto}
-.bat::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0f1412f5 0,#0f1412d9 36%,#0f141200 62%)}
-.bat .w{position:relative;width:100%}
-.bat .stack{max-width:min(470px,41vw);gap:18px}.bat h2{margin:0}
-.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-block:28px 0}
-.nums b{display:block;font-size:clamp(32px,3.3vw,46px);line-height:1.1;letter-spacing:-.02em}
-.row{display:grid;grid-template-columns:200px 1fr;gap:6px 40px;padding-block:26px;border-top:1px solid var(--line)}
-.row p{max-width:68ch;margin-top:6px}
-.lead{border-top:0;padding-top:0}
-.edu h2{margin-bottom:12px}
-.edu dl{margin:32px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:24px 56px}dt{font-weight:700}dd{margin:0;color:var(--dim)}
-footer{background:var(--hot);color:#1b0d08;padding-block:clamp(48px,7vw,88px)}
-footer .btns{margin-top:28px}
-footer a{color:inherit;text-decoration-color:currentColor}footer a:hover{color:#000}
-footer .btn{background:none;border-color:#1b0d08}footer .btn:hover{background:#1b0d08;color:#fff;border-color:#1b0d08}
-@media(max-width:860px){
- .hero .w,.two,.wide,.edu,.app{grid-template-columns:minmax(0,1fr)}
-.now{grid-template-columns:1fr 1fr}.hero img{max-height:420px}
- .nums{grid-template-columns:1fr 1fr}
- .bat .stack{max-width:none} .bat{min-height:0;background-position:62% 100%;background-size:auto 420px;background-repeat:no-repeat;padding:56px 0 440px}.bat::before{background:linear-gradient(#0f1412 calc(100% - 420px),#0f141200 calc(100% - 330px))}
- .row{grid-template-columns:minmax(0,1fr)}.edu dl{grid-template-columns:minmax(0,1fr)}
+button{font:inherit;color:var(--denim);background:none;border:0;padding:0;min-height:44px;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+button:hover{text-decoration-thickness:3px}
+#play{width:58px;text-align:left;font-weight:700}
+.track button{position:absolute;transform:translateX(-50%)}
+.track input{width:100%;margin:0;height:32px;accent-color:var(--denim);display:block}
+.views{display:flex;flex-wrap:wrap;gap:0 26px}
+.swing .t{margin-bottom:12px;max-width:40em}
+.more{padding-block:80px;display:grid;grid-template-columns:1fr 1fr;gap:56px 72px}
+.more .t:first-child{grid-column:1/-1;max-width:44em}
+.more .logo{width:300px}
+.past{padding-block:8px 80px}
+.pics{display:flex;gap:24px;margin-top:32px}
+.pics figure{flex:3}.pics figure:nth-child(2){flex:4.03}
+.pics figcaption{margin-top:12px;font-size:17px;max-width:24em}
+.school{background:var(--ink);color:#eceee9}
+.school .w{display:grid;grid-template-columns:1fr 1fr;gap:56px 72px;padding-block:72px}
+.school a{color:#a9cbf5}.school .soft{color:#b4bbb5}
+.end{padding-block:64px 80px}
+@media(max-width:820px){
+ body{font-size:18px}.top .t p{font-size:19px}
+ .top .w,.batt,.more,.school .w{grid-template-columns:minmax(0,1fr)}
+ .top .t{padding-block:40px 0}.top img{width:100%;margin-top:0}
+ .batt{padding-block:48px;gap:32px}.batt img{max-width:min(100%,380px)}
+ #fig{height:340px}.track button{font-size:15px}.ctl{gap:12px}
+ .more,.school .w{gap:44px}.more{padding-block:56px}
+ .pics{flex-direction:column;gap:36px}.pics img{width:100%}
 }
-@media(max-width:600px){nav .w{gap:18px;font-size:15px}nav b{display:none}nav .w{justify-content:space-between}.views button{flex:1 1 40%}.track button{font-size:13px;padding:0 2px}.now{gap:20px}#fig{height:330px}.two .card{grid-template-rows:auto 1fr}.term{font-size:12.5px;min-height:320px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<nav><div class="w"><b>Haoqing Wang</b><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
-
-<header class="hero"><div class="w">
-  <div class="me">
-    <h1>I'm Haoqing Wang.</h1>
-    <p class="dim">I'm an engineer who builds products end to end, from AI web apps to a Unix-like shell in C. I also <span class="nb">co-founded</span> a power bank company.</p>
-    <div class="btns"><a class="btn main" href="data/Haoqing-CV.pdf">Resume</a><a class="btn" href="https://github.com/Haoqing037">GitHub</a><a class="btn" href="https://www.linkedin.com/in/haoqing-wang/">LinkedIn</a></div>
+<header class="top"><div class="w">
+  <div class="t">
+    <h1>Haoqing Wang</h1>
+    <p>I'm a junior at the University of Illinois, studying statistics and computer science. I wrote a Unix shell in C, helped build an app that compares golf swings, and made a site that reads your syllabus for you.</p>
+    <p>In November 2026 I co-founded Batterday, a power bank company. I'm building its ERP system now.</p>
+    <p>I'm looking for a Summer 2027 internship in software, data, or quant.</p>
+    <div class="links"><a href="data/Haoqing-CV.pdf">Resume</a><a href="https://github.com/Haoqing037">GitHub</a><a href="https://www.linkedin.com/in/haoqing-wang/">LinkedIn</a><a href="mailto:haoqingwang037@gmail.com">Email</a></div>
   </div>
-  <img src="images/haoqing-hero.jpg" alt="Portrait of Haoqing Wang" width="962" height="962">
-  <dl class="now">
-    <div><dt>Studying</dt><dd>Statistics and Computer Science at UIUC. Junior, GPA&nbsp;3.82.</dd></div>
-    <div><dt>Building</dt><dd><a href="#batterday">Batterday</a>, the power bank company I <span class="nb">co-founded</span> in November 2026.</dd></div>
-    <div><dt>Contributing to</dt><dd>Era-Adjusted Baseball Statistics, and data work at the Illinois State Water Survey.</dd></div>
-    <div><dt>Looking for</dt><dd>A Summer 2027 internship in software, data, or quant.</dd></div>
-  </dl>
+  <img src="images/haoqing-hero.jpg" alt="Haoqing Wang" width="962" height="962">
 </div></header>
 
 <main>
-<section id="projects"><div class="w">
-  <h2>Projects</h2>
-  <div class="two">
-  <article class="card">
-    <pre class="term" id="term"></pre>
-    <div class="pad stack">
-      <h3>Unix-like shell</h3>
-      <p class="dim small">C, systems programming, 2026</p>
-      <p>Runs foreground and background jobs, handles signals, and supports I/O redirection and logical operators. Its built-in <code>ps</code> reads process details straight from <code>/proc</code>.</p>
-    </div>
-  </article>
-    <article class="card">
-      <div class="rig">
-        <div class="views" id="views"></div>
-        <canvas id="fig" tabindex="0" role="img" aria-label="Rotatable 3D demo of two golfers swinging. Use the left and right arrow keys to turn it."></canvas>
-        <div class="ctl"><button class="btn" id="play">Pause</button><div class="track"><div id="moms"></div><input id="t" type="range" min="0" max="1000" value="100" aria-label="Position in the swing"></div></div>
-      </div>
-      <div class="pad stack">
-        <h3><a href="https://swing-lab-cs222-team.hw83.chatgpt.site">Swing Lab</a></h3>
-        <p class="dim small">Python, FastAPI, OpenCV, MediaPipe. Four-person CS 222 project, 2026</p>
-        <p>Compares two golf swings from video. I wrote the elbow angle and angular velocity analysis, added automatic swing-moment suggestions, and cut local frame-rendering time by 65.8% in benchmarks.</p>
-        <p class="dim small">Drag to rotate. This 3D motion is a demo made for this page. The app works on 2D poses.</p>
-      </div>
-    </article>
+<section class="w batt">
+  <img src="images/batterday-machine.webp" alt="Rendering of a white Batterday power bank station with a screen and card reader" width="1220" height="1250">
+  <div class="t">
+    <h2>Batterday</h2>
+    <p>I put my own money into this one. I found the manufacturer, drew the logo, made the product renderings (this is one of them), and built <a href="https://batterday.us">batterday.us</a>.</p>
+    <p>The ERP is based on ERPNext, which is open source.</p>
+    <p>I already knew the business a little. From May 2025 to May 2026 I worked with ChargerGoGo and ran 10 of their stations. I went through more than 10,000 transactions in Python and SQL to find the busy hours, compared about 30 venues, and worked out how we should choose sites. Five of them made over $15,000 a year in profit.</p>
   </div>
-    <article class="card wide">
-      <div class="syl">
-        <div id="doc"><b>Sample syllabus</b>
-          <p>Midterm: Thursday, March 11, in class.</p>
-          <p>Grading: homework 40%, midterm 25%, final 35%.</p>
-          <p>Late homework loses 10% per day, up to 3 days.</p></div>
-        <div class="qs" id="qs"></div>
-        <div class="ans" id="ans" aria-live="polite"></div>
-      </div>
-      <div class="pad stack">
-        <h3><a href="https://syllabusdecoder.com">Syllabusdecoder.com</a></h3>
-        <p class="dim small">AI course and syllabus search, 2026</p>
-        <p>Built and deployed with the OpenAI API, official university course data, and uploaded syllabi. I refined the prompts to reduce unsupported answers about grading and logistics.</p>
-      </div>
-    </article>
-  <article class="card pad app">
-    <div class="stack"><h3>UIUC RSO Explorer</h3><p class="dim small">Java, Android, 2024</p></div>
-    <p>An Android app for searching 1,000+ campus organizations by keyword, with asynchronous loading and favorites that persist between sessions.</p>
-  </article>
+</section>
+
+<section class="swing"><div class="w">
+  <div class="t">
+    <h2><a href="https://swing-lab-cs222-team.hw83.chatgpt.site">Swing Lab</a></h2>
+    <p>Four of us built this for CS 222. You give it two golf videos, it finds the skeleton in each, and you can see where the swings come apart. I wrote the elbow angle and angular velocity code, the part that suggests key moments, and the synced overlay. I also cut the time it takes to render frames locally by 65.8%.</p>
+  </div>
+  <div class="views" id="views"></div>
+  <canvas id="fig" tabindex="0" role="img" aria-label="Rotatable 3D demo of two golfers swinging. Use the left and right arrow keys to turn it."></canvas>
+  <div class="ctl"><button id="play">Pause</button><div class="track"><div id="moms"></div><input id="t" type="range" min="0" max="1000" value="100" aria-label="Position in the swing"></div></div>
+  <p class="soft">Drag to turn them around. I made these two golfers up for this page. The real app works in 2D, with Python, FastAPI, OpenCV, and MediaPipe.</p>
 </div></section>
 
-<section class="bat" id="batterday"><div class="w"><div class="stack">
-  <h2>Co-founding Batterday</h2>
-  <p>Batterday is an early-stage power bank company in the U.S. that we started in November 2026. I invested in it, selected the manufacturer, and designed the logo, product renderings, and website.</p>
-  <p>I'm now building its internal ERP system on the open-source ERPNext project.</p>
-  <div><a class="btn" href="https://batterday.us">Visit batterday.us</a></div>
-</div></div></section>
+<section class="w more">
+  <div class="t">
+    <a href="https://syllabusdecoder.com"><img class="logo" src="images/syllabus-decoder.png" alt="Syllabus Decoder" width="727" height="97"></a>
+    <p>Upload a syllabus and ask it when the midterm is. It uses the OpenAI API along with the university's own course data. I kept reworking the prompts so it wouldn't make up answers about grading and deadlines.</p>
+  </div>
+  <div class="t">
+    <h2>A Unix shell</h2>
+    <p>Written in C. It handles background jobs, signals, redirection, and logical operators, and it has its own <code>ps</code> that reads straight from <code>/proc</code>.</p>
+  </div>
+  <div class="t">
+    <h2>RSO Explorer</h2>
+    <p>An Android app in Java for searching UIUC's 1,000+ student organizations. You can save the ones you like.</p>
+  </div>
+</section>
 
-<section id="experience"><div class="w">
-  <h2>Experience and research</h2>
-  <div class="row lead"><div class="dim">May 2025 – May 2026</div><div><h3>Data &amp; Operations Analyst Intern and Distribution Partner, ChargerGoGo</h3>
-    <p>I analyzed charging-station transactions in Python and SQL to find peak demand, and built the framework we used to choose sites.</p>
-    <div class="nums"><div><b>10,000+</b><span class="dim">transactions analyzed</span></div><div><b>$15K+</b><span class="dim">annual profit across five sites</span></div><div><b>~30</b><span class="dim">venues compared</span></div><div><b>10</b><span class="dim">stations operated</span></div></div></div></div>
-  <div id="rows"></div>
-</div></section>
+<section class="w past">
+  <h2>Outside of code</h2>
+  <div class="pics">
+    <figure><img src="images/trunk.jpg" alt="Vintage denim and work jackets piled in the trunk of a car" width="900" height="1200" loading="lazy"><figcaption>Whiplash VTG, my online vintage shop, since February 2025. I sell old Carhartt. It has sold over $3,000 so far.</figcaption></figure>
+    <figure><img src="images/basement-sign.jpg" alt="The Basement FG name on a concrete wall" width="900" height="893" loading="lazy"><figcaption>In 2025 I bought vintage in the U.S. for Basement FG's store opening in Shanghai, and kept track of costs on more than 500 pieces.</figcaption></figure>
+    <figure><img src="images/coffee.jpg" alt="Haoqing in a cap, mask, and apron at Nowwa Coffee" width="800" height="1067" loading="lazy"><figcaption>Summer 2023, assistant manager at a Nowwa Coffee in Tangshan, China.</figcaption></figure>
+  </div>
+</section>
 
-<section id="education" style="background:var(--up)"><div class="w edu">
-  <div><h2>University of Illinois Urbana-Champaign</h2>
-    <p>B.S. in Statistics &amp; Computer Science, expected May 2028. GPA 3.82/4.00.</p>
-    <dl>
-      <div><dt>Computer science</dt><dd>Data Structures, Computer Architecture, System Programming, Software Design Lab, Discrete Structures, Applied Machine Learning</dd></div>
-      <div><dt>Statistics and math</dt><dd>Statistics and Probability I, Statistical Modeling I, Statistical Data Management, Linear Algebra, Calculus III</dd></div>
-      <div><dt>Spring 2027</dt><dd>Intro to Generative AI, Numerical Methods I, Statistics and Probability II</dd></div>
-      <div><dt>Tools</dt><dd>Python, Java, SQL, C++, C, R, Pandas, NumPy, scikit-learn, FastAPI, OpenCV, OpenAI API, Git, Linux, Supabase, Vercel</dd></div>
-    </dl></div>
+<section class="school"><div class="w">
+  <div class="t">
+    <h2>Research and campus jobs</h2>
+    <p>I help Prof. Daniel J. Eck with <a href="https://eckeraadjustment.web.illinois.edu/">Era-Adjusted Baseball Statistics</a>: shared leaderboard links, player pages, and player cards. Since October 2026.</p>
+    <p>At the Illinois State Water Survey I write SQL and cleaning scripts to merge two big hydrogeology datasets. Since September 2026.</p>
+    <p>In spring 2025 I organized 400+ annotated videos for <a href="https://yuqunw.github.io/SceneDiff">SceneDiff</a> and came up with the object labeling rules the team used. The ECCV 2026 paper thanks me for it.</p>
+    <p>I was also a course assistant for CS 124, helping students with Java. And in 2023 I wrote a paper on my own, comparing random forest and logistic regression on facial measurements, that got into EMIS 2023.</p>
+  </div>
+  <div class="t">
+    <h2>School</h2>
+    <p>B.S. in Statistics &amp; Computer Science at UIUC, graduating May 2028. GPA 3.82/4.00.</p>
+    <p>So far: data structures, computer architecture, system programming, applied machine learning, statistical modeling, statistical data management, probability, linear algebra.</p>
+    <p>Spring 2027: generative AI, numerical methods, more probability.</p>
+    <p class="soft">I use Python, SQL, Java, C, C++, and R, plus pandas, NumPy, scikit-learn, FastAPI, OpenCV, Supabase, Vercel, Git, and Linux.</p>
+  </div>
 </div></section>
 </main>
 
-<footer id="contact"><div class="w">
-  <h2>Hiring for Summer 2027? Let's talk.</h2>
-  <div class="btns"><a class="btn" href="mailto:haoqingwang037@gmail.com">haoqingwang037@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/haoqing-wang/">LinkedIn</a><a class="btn" href="data/Haoqing-CV.pdf">Resume</a></div>
-</div></footer>
+<footer class="w end"><p>If you're hiring, or you just want to talk about power banks or old Carhartt, write to me at <a href="mailto:haoqingwang037@gmail.com">haoqingwang037@gmail.com</a>.</p></footer>
 
 <script>{
 const $=id=>document.getElementById(id), calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const A='#f4f6f1', B='#ff7d5c', TAU=Math.PI*2;
-
-$('rows').innerHTML=[
-['Oct 2026 – Present','Web Developer, <a href="https://eckeraadjustment.web.illinois.edu/">Era-Adjusted Baseball Statistics</a>','With Prof. Daniel J. Eck at the University of Illinois. Helping improve a public baseball statistics website, including shared leaderboard links, player pages, and shareable player cards.'],
-['Sep 2026 – Present','Undergraduate Research Assistant, Illinois State Water Survey','Write SQL queries and data-cleaning scripts to validate, reconcile, and merge two large hydrogeological datasets.'],
-['Jan – May 2025','Undergraduate Research Assistant, <a href="https://yuqunw.github.io/SceneDiff">SceneDiff</a>','Structured and cleaned 400+ annotated videos and proposed an object-labeling protocol that the team adopted. Acknowledged for data collection and annotation in the ECCV 2026 paper.'],
-['2025','Course Assistant, CS 124','Gave three hours of weekly support in a Java course enrolling 1,200+ students.'],
-['Feb 2025 – Present','Founder, Whiplash VTG','An online vintage apparel shop with 10K+ views and $3,000+ in sales.'],
-['2025','Buyer &amp; Logistics Coordinator, Basement FG','Sourced vintage inventory for a Shanghai store opening and tracked costs for 500+ garments.'],
-['2023','Sole author, facial-feature classification paper, accepted at EMIS 2023','Compared Random Forest and Logistic Regression on about 5,000 facial-geometry records, reaching 95% accuracy and a 0.97 ROC-AUC.']
-].map(r=>`<div class="row"><div class="dim">${r[0]}</div><div><h3>${r[1]}</h3><p class="dim">${r[2]}</p></div></div>`).join('');
+const A='#15181a', B='#2a63ad', TAU=Math.PI*2;
 
 /* Demo swing in 3D. x: toward the target, y: up, z: toward the ball.
    Keyframes: [time, hand angle, hand reach, club angle, shoulder turn, hip turn, hip shift], degrees */
@@ -235,30 +172,30 @@ const BONES=[['L','R',1],['L','hl',1],['R','hr',1],['hl','hr',1],['L','eL',1.25]
 const scene=(g,X0,Y,S,t,yaw,pitch,gap=0)=>{let X=X0;const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
   const pr=q=>{const x=q[0]*cy+(q[2]-.15)*sy,z=-q[0]*sy+(q[2]-.15)*cy,y=q[1]-.9,z2=z*cp+y*sp,k=6/(6-z2);return[X+x*S*k,Y-(y*cp-z*sp)*S*k,z2,k]};
   g.lineCap=g.lineJoin='round';
-  for(const side of gap?[-1,1]:[0]){X=X0+side*gap*S;for(const r of[.45,.9,1.35]){g.beginPath();for(let i=0;i<=48;i++){const p=pr([Math.cos(i/24*Math.PI)*r,0,.15+Math.sin(i/24*Math.PI)*r]);g[i?'lineTo':'moveTo'](p[0],p[1])}if(r===1.35){g.fillStyle='#1c2b22';g.fill()}g.strokeStyle='#34483b';g.lineWidth=1;g.stroke()}
-  {const a=pr([-1.22,0,.72]),b=pr([1.22,0,.72]);g.strokeStyle='#4d6455';g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()}}
+  for(const side of gap?[-1,1]:[0]){X=X0+side*gap*S;for(const r of[.45,.9,1.35]){g.beginPath();for(let i=0;i<=48;i++){const p=pr([Math.cos(i/24*Math.PI)*r,0,.15+Math.sin(i/24*Math.PI)*r]);g[i?'lineTo':'moveTo'](p[0],p[1])}if(r===1.35){g.fillStyle='#c3c7be';g.fill()}g.strokeStyle='#aeb3a8';g.lineWidth=1;g.stroke()}
+  {const a=pr([-1.22,0,.72]),b=pr([1.22,0,.72]);g.strokeStyle='#8d9388';g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()}}
   const items=[];
   [[1,B],[0,A]].forEach(([j,col])=>{const p=pick(j,t);X=X0+(j?1:-1)*gap*S;
-    g.strokeStyle='#0007';for(const[a,b]of BONES){const u=pr([p[a][0],0,p[a][2]]),v=pr([p[b][0],0,p[b][2]]);g.lineWidth=S*.02;g.beginPath();g.moveTo(u[0],u[1]);g.lineTo(v[0],v[1]);g.stroke()}
+    g.strokeStyle='#0002';for(const[a,b]of BONES){const u=pr([p[a][0],0,p[a][2]]),v=pr([p[b][0],0,p[b][2]]);g.lineWidth=S*.02;g.beginPath();g.moveTo(u[0],u[1]);g.lineTo(v[0],v[1]);g.stroke()}
     g.lineCap='butt';const M=80,span=.34;for(let i=0;i<M;i++){const a=t-span*(1-i/M),b=t-span*(1-(i+1)/M);if(a<.1)continue;const q=pick(j,a),r=pick(j,b),c1=pr(q.club),c2=pr(r.club),h1=pr(q.hand),h2=pr(r.hand),al=(i/M)**2;
       g.globalAlpha=al*(j?.10:.13);g.fillStyle=col;g.beginPath();g.moveTo(h1[0],h1[1]);g.lineTo(c1[0],c1[1]);g.lineTo(c2[0],c2[1]);g.lineTo(h2[0],h2[1]);g.fill();
       g.globalAlpha=al*.9;g.strokeStyle=col;g.lineWidth=S*.012;g.beginPath();g.moveTo(c1[0],c1[1]);g.lineTo(c2[0],c2[1]);g.stroke()}
     g.globalAlpha=1;g.lineCap='round';
     for(const[a,b,w]of BONES){const u=pr(p[a]),v=pr(p[b]);items.push([(u[2]+v[2])/2,()=>{g.lineWidth=S*.026*w*(u[3]+v[3])/2;g.strokeStyle=col;g.beginPath();g.moveTo(u[0],u[1]);g.lineTo(v[0],v[1]);g.stroke()}])}
     for(const a of JOINTS){const u=pr(p[a]);items.push([u[2]+.01,()=>{g.fillStyle=col;g.beginPath();g.arc(u[0],u[1],S*.026*u[3],0,TAU);g.fill()}])}
-    const c=pr(p.club),h=pr(p.head);items.push([c[2],()=>{g.fillStyle=col;g.beginPath();g.arc(c[0],c[1],S*.032*c[3],0,TAU);g.fill()}],[h[2],()=>{g.fillStyle='#0f1412';g.strokeStyle=col;g.lineWidth=S*.026;g.beginPath();g.arc(h[0],h[1],S*.105*h[3],0,TAU);g.fill();g.stroke()}])});
+    const c=pr(p.club),h=pr(p.head);items.push([c[2],()=>{g.fillStyle=col;g.beginPath();g.arc(c[0],c[1],S*.032*c[3],0,TAU);g.fill()}],[h[2],()=>{g.fillStyle='#d3d6cf';g.strokeStyle=col;g.lineWidth=S*.026;g.beginPath();g.arc(h[0],h[1],S*.105*h[3],0,TAU);g.fill();g.stroke()}])});
   for(const side of gap?[-1,1]:[0]){X=X0+side*gap*S;const f=Math.max(0,(t-(side>0?.62:.6))/.2);if(f<1){const b=pr([.03+f*5,.03+f*2.2-f*f*.5,.72]);items.push([b[2],()=>{g.fillStyle='#fff';g.beginPath();g.arc(b[0],b[1],S*.03*b[3],0,TAU);g.fill()}])}}
   items.sort((a,b)=>a[0]-b[0]).forEach(i=>i[1]())};
 
-const cam={y:-.5,p:.18,ty:null,tp:.18,g:0,tg:0};
-const lab=t=>{const[g,w,h]=fit($('fig'));const S=Math.min(h/2.95,w/(3.1+cam.g*2.1));scene(g,w/2,h*.54,S,t,cam.y,cam.p,cam.g)};
+const cam={y:-.5,p:.18,ty:null,tp:.18,g:1.25,tg:1.25};
+const lab=t=>{const[g,w,h]=fit($('fig'));const S=Math.min(h/3.2,w/(3.1+cam.g*2.1));scene(g,w/2,h*.54,S,t,cam.y,cam.p,cam.g)};
 const sl=$('t'),seen={};let run=!calm,held=false,turned=calm;
 const drawLab=()=>lab(sl.value/1000),setRun=v=>{run=v;$('play').textContent=v?'Pause':'Play';if(v&&calm)requestAnimationFrame(loop)};
 sl.oninput=()=>{setRun(false);drawLab()};$('play').onclick=()=>{if(!run&&sl.value>=1000)sl.value=0;setRun(!run)};
 [['Address',.1],['Top',.42],['Impact',.6],['Finish',.9]].forEach(([n,t])=>{const b=document.createElement('button');b.textContent=n;b.style.left=t*100+'%';b.onclick=()=>{setRun(false);sl.value=t*1000;drawLab()};$('moms').append(b)});
 const goCam=(y,p)=>{turned=true;if(calm){cam.y=y;cam.p=p;drawLab()}else{cam.ty=y;cam.tp=p}};
 [['Face-on',0,.08],['Down the line',Math.PI/2,.08],['From above',-.3,1.2]].forEach(([n,y,p])=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>goCam(y,p);$('views').append(b)});
-{const b=document.createElement('button');b.textContent='Side by side';b.onclick=()=>{cam.tg=cam.tg?0:1.25;b.textContent=cam.tg?'Overlay':'Side by side';if(calm){cam.g=cam.tg;drawLab()}};$('views').prepend(b)}
+{const b=document.createElement('button');b.textContent='Overlay them';b.onclick=()=>{cam.tg=cam.tg?0:1.25;b.textContent=cam.tg?'Overlay them':'Side by side';if(calm){cam.g=cam.tg;drawLab()}};$('views').prepend(b)}
 const f=$('fig');let px,py;
 f.onpointerdown=e=>{held=turned=true;cam.ty=null;px=e.clientX;py=e.clientY;f.setPointerCapture(e.pointerId)};
 f.onpointermove=e=>{if(!held)return;cam.y+=(e.clientX-px)*.01;if(e.pointerType==='mouse')cam.p=Math.max(-.05,Math.min(1.35,cam.p+(e.clientY-py)*.008));px=e.clientX;py=e.clientY;drawLab()};
@@ -274,18 +211,6 @@ let pos=.1;const loop=n=>{const dt=Math.min(.05,(n-last)/1000);last=n;
     drawLab()}
   if(!calm||run)requestAnimationFrame(loop)};let hold=0;
 if(!calm)requestAnimationFrame(loop);
-
-/* Syllabus demo */
-const Q=[['When is the midterm?','The midterm is Thursday, March 11, in class.',0],['How much is the final worth?','The final is 35% of the grade.',1],['Can I turn in work late?','Yes, up to 3 days late, with 10% off per day.',2],['Is there extra credit?',"The syllabus doesn't say, so ask the instructor.",-1]];
-const ask=i=>{$('ans').textContent=Q[i][1];document.querySelectorAll('#doc p').forEach((p,j)=>p.classList.toggle('on',j===Q[i][2]));[...$('qs').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i))};
-Q.forEach((q,i)=>{const b=document.createElement('button');b.textContent=q[0];b.onclick=()=>ask(i);$('qs').append(b)});ask(0);
-
-/* Shell demo */
-const T=[['$ ','sleep 60 &'],['','[process 4127 running in background]'],['$ ','echo "hello" > note.txt'],['$ ','cat note.txt && echo done'],['','hello\ndone'],['$ ','ps'],['','PID   NLWP  VSZ    STAT  TIME  COMMAND\n4101  1     8412k  S     0:00  ./shell\n4127  1     5684k  S     0:00  sleep 60'],['$ ','']];
-const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-const term=n=>{let o='';for(const[p,s]of T){if(n<=0&&n>-1e8&&o){break}const k=p?s.slice(0,n):s;o+=(o?'\n':'')+(p?'<i>$</i> ':'')+esc(k);n-=p?s.length+6:8}$('term').innerHTML=o};
-term(1e9);
-if(!calm){const to=new IntersectionObserver(e=>{if(!e[0].isIntersecting)return;to.disconnect();let n=1;const iv=setInterval(()=>{term(n++);if(n>130){clearInterval(iv);term(1e9)}},45)},{threshold:.6});to.observe($('term'))}
 }</script>
 </body>
 </html>
