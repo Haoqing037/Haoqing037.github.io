@@ -4,146 +4,103 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Haoqing Wang</title>
-<meta name="description" content="Haoqing Wang studies statistics and computer science at UIUC, builds software, and co-founded Batterday.">
+<meta name="description" content="Haoqing Wang is a Statistics and Computer Science junior at the University of Illinois who builds software and co-founded Batterday.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&display=swap">
 <style>
-:root{--wall:#d3d6cf;--floor:#e9ebe6;--ink:#15181a;--soft:#4b524e;--denim:#23538f}
+:root{--ink:#0d2344;--soft:#51627d;--line:#ccd5e2;--blue:#1f5fd0}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--floor);color:var(--ink);font:19px/1.5 'Cabin',system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.55 'Libre Franklin',system-ui,sans-serif}
+.w{max-width:1140px;margin:auto;padding:64px 24px 96px}
 img{display:block;max-width:100%;height:auto}
-h1,h2,p,figure{margin:0}
-h1{font-size:clamp(40px,4.6vw,60px);line-height:1.05;letter-spacing:-.02em}
-h2{font-size:clamp(28px,2.8vw,36px);line-height:1.15;letter-spacing:-.015em}
-a{color:var(--denim);text-underline-offset:3px;text-decoration-thickness:1px}
-a:hover{text-decoration-thickness:3px}
-:focus-visible{outline:3px solid var(--denim);outline-offset:3px}
-.w{max-width:1180px;margin:auto;padding-inline:max(4vw,20px)}
-.t{display:grid;gap:18px;align-content:start;max-width:34em}
-.soft{color:var(--soft)}
-.top{background:linear-gradient(90deg,#d0d2cc,#d4d7d0 60%,#d0d3cc);overflow:hidden}
-.top .w{display:grid;grid-template-columns:1fr 1.05fr;gap:24px;align-items:end}
-.top .t{align-self:center;padding-block:72px}
-.top .t p{font-size:21px}
-.top img{width:118%;max-width:none;margin-top:32px;-webkit-mask:linear-gradient(90deg,#0000,#000 12% 93%,#0000),linear-gradient(#0000,#000 4%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 12% 93%,#0000),linear-gradient(#0000,#000 4%);mask-composite:intersect}
-.links{display:flex;flex-wrap:wrap;gap:4px 26px;font-weight:700}
-.links a{padding-block:8px}
-.batt{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding-block:72px}
-.swing{background:var(--wall)}
-.swing .w{padding-block:64px 72px}
-#fig{width:100%;height:520px;display:block;cursor:grab;touch-action:pan-y;margin-block:8px}#fig:active{cursor:grabbing}
-.ctl{display:flex;align-items:end;gap:24px}
-.track{flex:1}#moms{position:relative;height:44px}
-button{font:inherit;color:var(--denim);background:none;border:0;padding:0;min-height:44px;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-button:hover{text-decoration-thickness:3px}
-#play{width:58px;text-align:left;font-weight:700}
-.track button{position:absolute;transform:translateX(-50%)}
-.track input{width:100%;margin:0;height:32px;accent-color:var(--denim);display:block}
-.views{display:flex;flex-wrap:wrap;gap:0 26px}
-.swing .t{margin-bottom:12px;max-width:40em}
-.more{padding-block:80px;display:grid;grid-template-columns:1fr 1fr;gap:56px 72px}
-.more .t:first-child{grid-column:1/-1;max-width:44em}
-.more .logo{width:300px}
-.past{padding-block:8px 80px}
-.pics{display:flex;gap:24px;margin-top:32px}
-.pics figure{flex:3}.pics figure:nth-child(2){flex:4.03}
-.pics figcaption{margin-top:12px;font-size:17px;max-width:24em}
-.school{background:var(--ink);color:#eceee9}
-.school .w{display:grid;grid-template-columns:1fr 1fr;gap:56px 72px;padding-block:72px}
-.school a{color:#a9cbf5}.school .soft{color:#b4bbb5}
-.end{padding-block:64px 80px}
-@media(max-width:820px){
- body{font-size:18px}.top .t p{font-size:19px}
- .top .w,.batt,.more,.school .w{grid-template-columns:minmax(0,1fr)}
- .top .t{padding-block:40px 0}.top img{width:100%;margin-top:0}
- .batt{padding-block:48px;gap:32px}.batt img{max-width:min(100%,380px)}
- #fig{height:340px}.track button{font-size:15px}.ctl{gap:12px}
- .more,.school .w{gap:44px}.more{padding-block:56px}
- .pics{flex-direction:column;gap:36px}.pics img{width:100%}
+h1,h2,p{margin:0}
+h1{font-size:46px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+h2{font-size:28px;font-weight:600;letter-spacing:-.01em;margin:72px 0 18px}
+a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--blue)}
+a:hover{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+header{display:grid;grid-template-columns:250px 1fr;gap:56px;align-items:center;margin-bottom:52px}
+header img{width:250px;height:250px;object-fit:cover;object-position:50% 10%}
+header p{font-size:21px;line-height:1.5;margin-top:14px;max-width:34em}
+.l{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:20px}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{display:grid;grid-template-columns:282px 1fr auto 14px;gap:4px 24px;align-items:baseline;padding:18px 0;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary b{font-size:22px;font-weight:600;line-height:1.3}
+summary:hover b{color:var(--blue)}
+time{color:var(--soft);white-space:nowrap}
+summary::after{content:"";width:9px;height:9px;border:solid var(--blue);border-width:0 2px 2px 0;transform:translateY(-4px) rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:rotate(225deg)}
+.in{padding:8px 0 44px 306px;display:grid;gap:28px}
+.in>div:first-child{display:grid;gap:14px;max-width:38em}
+.in>img{max-width:420px;width:100%}
+code{font-size:.95em}
+.demo{margin-left:-306px}
+#fig{width:100%;height:480px;display:block;cursor:grab;touch-action:pan-y}#fig:active{cursor:grabbing}
+button{font:inherit;font-weight:600;color:var(--ink);background:none;border:0;padding:0;min-height:44px;cursor:pointer}
+button:hover{color:var(--blue)}
+.views{display:flex;flex-wrap:wrap;gap:0 28px}
+.ctl{display:flex;align-items:end;gap:24px}#play{width:60px;text-align:left}
+.track{flex:1}#moms{position:relative;height:44px}.track button{position:absolute;transform:translateX(-50%);font-weight:400}
+.track input{width:100%;margin:0;height:32px;accent-color:var(--blue);display:block}
+.note{color:var(--soft);font-size:16px;margin-top:8px}
+dl{margin:0;display:grid;grid-template-columns:282px 1fr;gap:14px 24px}dt{font-weight:600}dd{margin:0}
+@media(max-width:760px){
+ body{font-size:17px}.w{padding:32px 20px 64px}
+ header{grid-template-columns:minmax(0,1fr);gap:24px;margin-bottom:40px}header img{width:168px;height:168px}
+ h1{font-size:38px}header p{font-size:19px}h2{margin-top:56px}
+ summary{grid-template-columns:1fr 14px}summary span,time{grid-column:1}summary::after{grid-column:2;grid-row:1}
+ .in{padding-left:0}.demo{margin-left:0}#fig{height:330px}.ctl{gap:12px}.track button{font-size:14px}
+ dl{grid-template-columns:minmax(0,1fr);gap:4px}dd{margin-bottom:14px}
 }
+@media(prefers-reduced-motion:reduce){summary::after{transition:none}}
 </style>
 </head>
-<body>
-<header class="top"><div class="w">
-  <div class="t">
-    <h1>Haoqing Wang</h1>
-    <p>I'm a junior at the University of Illinois, studying statistics and computer science. I wrote a Unix shell in C, helped build an app that compares golf swings, and made a site that reads your syllabus for you.</p>
-    <p>In November 2026 I co-founded Batterday, a power bank company. I'm building its ERP system now.</p>
-    <p>I'm looking for a Summer 2027 internship in software, data, or quant.</p>
-    <div class="links"><a href="data/Haoqing-CV.pdf">Resume</a><a href="https://github.com/Haoqing037">GitHub</a><a href="https://www.linkedin.com/in/haoqing-wang/">LinkedIn</a><a href="mailto:haoqingwang037@gmail.com">Email</a></div>
-  </div>
-  <img src="images/haoqing-hero.jpg" alt="Haoqing Wang" width="962" height="962">
-</div></header>
-
+<body><div class="w">
+<header>
+  <img src="images/headshot.jpg" alt="Haoqing Wang" width="700" height="700">
+  <div><h1>Haoqing Wang</h1>
+  <p>Statistics and Computer Science junior at the University of Illinois. I build software and co-founded a power bank company. Looking for a Summer 2027 internship in software, data, or quant.</p>
+  <div class="l"><a href="data/Haoqing-CV.pdf">Resume</a><a href="https://github.com/Haoqing037">GitHub</a><a href="https://www.linkedin.com/in/haoqing-wang/">LinkedIn</a><a href="mailto:haoqingwang037@gmail.com">Email</a></div></div>
+</header>
 <main>
-<section class="w batt">
-  <img src="images/batterday-machine.webp" alt="Rendering of a white Batterday power bank station with a screen and card reader" width="1220" height="1250">
-  <div class="t">
-    <h2>Batterday</h2>
-    <p>I put my own money into this one. I found the manufacturer, drew the logo, made the product renderings (this is one of them), and built <a href="https://batterday.us">batterday.us</a>.</p>
-    <p>The ERP is based on ERPNext, which is open source.</p>
-    <p>I already knew the business a little. From May 2025 to May 2026 I worked with ChargerGoGo and ran 10 of their stations. I went through more than 10,000 transactions in Python and SQL to find the busy hours, compared about 30 venues, and worked out how we should choose sites. Five of them made over $15,000 a year in profit.</p>
-  </div>
+<section aria-label="Projects">
+<details><summary><b>Batterday</b><span>Co-founder. Power bank company, website and ERP system</span><time>2026 to now</time></summary><div class="in"><div><p>Batterday is an early-stage power bank company in the U.S. that I co-founded in November 2026. I invested in it, chose the manufacturer, and designed the logo, the product renderings, and the website.</p><p>I am now building its internal ERP system on ERPNext, an open-source project.</p><p><a href="https://batterday.us">Visit batterday.us</a></p></div><img src="images/batterday-machine.webp" alt="Rendering of a white Batterday power bank station with a screen and card reader" width="1220" height="1250" loading="lazy"></div></details>
+<details id="swing"><summary><b>Swing Lab</b><span>Compares two golf swings from video. Python, FastAPI, OpenCV</span><time>2026</time></summary><div class="in"><div><p>You give it two golf videos. It finds the skeleton in each, lines them up, and shows where the swings differ. Four of us built it for CS 222.</p><p>I wrote the elbow angle and angular velocity analysis, the automatic key-moment suggestions, and the synchronized overlay. I also cut the time it takes to render frames locally by 65.8%.</p><p><a href="https://swing-lab-cs222-team.hw83.chatgpt.site">Visit Swing Lab</a></p></div>
+<div class="demo"><div class="views" id="views"></div>
+<canvas id="fig" tabindex="0" role="img" aria-label="Rotatable 3D demo of two golfers swinging. Use the left and right arrow keys to turn it."></canvas>
+<div class="ctl"><button id="play">Pause</button><div class="track"><div id="moms"></div><input id="t" type="range" min="0" max="1000" value="100" aria-label="Position in the swing"></div></div>
+<p class="note">Drag to turn. The motion is a 3D demo made for this page. The app itself works on 2D poses.</p></div></div></details>
+<details><summary><b>Syllabus Decoder</b><span>Answers questions about your syllabus. OpenAI API</span><time>2026</time></summary><div class="in"><div><p>Upload a syllabus and ask about deadlines, grading, or policies. It uses the OpenAI API with official university course data and the files you upload. I refined the prompts to cut down on unsupported answers about grading and logistics.</p><p><a href="https://syllabusdecoder.com">Visit syllabusdecoder.com</a></p></div></div></details>
+<details><summary><b>Unix shell</b><span>Jobs, signals, and redirection, written in C</span><time>2026</time></summary><div class="in"><div><p>Runs foreground and background jobs, handles signals, and supports I/O redirection and logical operators. Its built-in <code>ps</code> reads process details straight from <code>/proc</code>.</p></div></div></details>
+<details><summary><b>RSO Explorer</b><span>Android app for finding student organizations. Java</span><time>2024</time></summary><div class="in"><div><p>Search 1,000+ UIUC student organizations by keyword. Results load asynchronously, and favorites are saved between sessions.</p></div></div></details>
 </section>
-
-<section class="swing"><div class="w">
-  <div class="t">
-    <h2><a href="https://swing-lab-cs222-team.hw83.chatgpt.site">Swing Lab</a></h2>
-    <p>Four of us built this for CS 222. You give it two golf videos, it finds the skeleton in each, and you can see where the swings come apart. I wrote the elbow angle and angular velocity code, the part that suggests key moments, and the synced overlay. I also cut the time it takes to render frames locally by 65.8%.</p>
-  </div>
-  <div class="views" id="views"></div>
-  <canvas id="fig" tabindex="0" role="img" aria-label="Rotatable 3D demo of two golfers swinging. Use the left and right arrow keys to turn it."></canvas>
-  <div class="ctl"><button id="play">Pause</button><div class="track"><div id="moms"></div><input id="t" type="range" min="0" max="1000" value="100" aria-label="Position in the swing"></div></div>
-  <p class="soft">Drag to turn them around. I made these two golfers up for this page. The real app works in 2D, with Python, FastAPI, OpenCV, and MediaPipe.</p>
-</div></section>
-
-<section class="w more">
-  <div class="t">
-    <a href="https://syllabusdecoder.com"><img class="logo" src="images/syllabus-decoder.png" alt="Syllabus Decoder" width="727" height="97"></a>
-    <p>Upload a syllabus and ask it when the midterm is. It uses the OpenAI API along with the university's own course data. I kept reworking the prompts so it wouldn't make up answers about grading and deadlines.</p>
-  </div>
-  <div class="t">
-    <h2>A Unix shell</h2>
-    <p>Written in C. It handles background jobs, signals, redirection, and logical operators, and it has its own <code>ps</code> that reads straight from <code>/proc</code>.</p>
-  </div>
-  <div class="t">
-    <h2>RSO Explorer</h2>
-    <p>An Android app in Java for searching UIUC's 1,000+ student organizations. You can save the ones you like.</p>
-  </div>
+<section>
+<h2>Experience and research</h2>
+<details><summary><b>ChargerGoGo</b><span>Ran 10 charging stations and analyzed 10,000+ transactions</span><time>2025 to 2026</time></summary><div class="in"><div><p>Data and operations analyst intern and distribution partner, May 2025 to May 2026.</p><p>I used Python and SQL to find peak demand in more than 10,000 charging transactions, compared about 30 venues, and built the framework we used to choose sites. Five sites brought in over $15,000 in annual profit.</p></div></div></details>
+<details><summary><b>Era-Adjusted Baseball</b><span>Web developer with Prof. Daniel J. Eck</span><time>2026 to now</time></summary><div class="in"><div><p>I help improve a public baseball statistics site: shared leaderboard links, player pages, and shareable player cards.</p><p><a href="https://eckeraadjustment.web.illinois.edu/">Visit the site</a></p></div></div></details>
+<details><summary><b>Illinois State Water Survey</b><span>Undergraduate research assistant. SQL and data cleaning</span><time>2026 to now</time></summary><div class="in"><div><p>I write SQL queries and cleaning scripts to validate, reconcile, and merge two large hydrogeological datasets.</p></div></div></details>
+<details><summary><b>SceneDiff</b><span>Undergraduate research assistant. Video data for an ECCV 2026 paper</span><time>2025</time></summary><div class="in"><div><p>I structured and cleaned 400+ annotated videos and proposed an object labeling protocol that the team adopted. The paper acknowledges my data collection and annotation work.</p><p><a href="https://yuqunw.github.io/SceneDiff">See the project</a></p></div></div></details>
+<details><summary><b>EMIS 2023 paper</b><span>Sole author. Random forest and logistic regression on facial features</span><time>2023</time></summary><div class="in"><div><p>I compared the two models on about 5,000 facial-geometry records and reached 95% accuracy and a 0.97 ROC-AUC.</p></div></div></details>
+<details><summary><b>CS 124</b><span>Course assistant for a 1,200-student Java course</span><time>2025</time></summary><div class="in"><div><p>I gave three hours of support a week to students learning Java.</p></div></div></details>
+<details><summary><b>Whiplash VTG</b><span>Founder of an online vintage clothing shop</span><time>2025 to now</time></summary><div class="in"><div><p>I find and sell vintage workwear, mostly Carhartt. The shop has had 10,000+ views and over $3,000 in sales.</p></div><img src="images/trunk.jpg" alt="Vintage denim and work jackets piled in the trunk of a car" width="900" height="1200" loading="lazy"></div></details>
+<details><summary><b>Basement FG</b><span>Vintage buyer for a Shanghai store opening</span><time>2025</time></summary><div class="in"><div><p>I sourced vintage inventory in the U.S. and tracked costs for 500+ garments.</p></div></div></details>
 </section>
-
-<section class="w past">
-  <h2>Outside of code</h2>
-  <div class="pics">
-    <figure><img src="images/trunk.jpg" alt="Vintage denim and work jackets piled in the trunk of a car" width="900" height="1200" loading="lazy"><figcaption>Whiplash VTG, my online vintage shop, since February 2025. I sell old Carhartt. It has sold over $3,000 so far.</figcaption></figure>
-    <figure><img src="images/basement-sign.jpg" alt="The Basement FG name on a concrete wall" width="900" height="893" loading="lazy"><figcaption>In 2025 I bought vintage in the U.S. for Basement FG's store opening in Shanghai, and kept track of costs on more than 500 pieces.</figcaption></figure>
-    <figure><img src="images/coffee.jpg" alt="Haoqing in a cap, mask, and apron at Nowwa Coffee" width="800" height="1067" loading="lazy"><figcaption>Summer 2023, assistant manager at a Nowwa Coffee in Tangshan, China.</figcaption></figure>
-  </div>
+<section>
+<h2>Education</h2>
+<dl>
+<dt>University of Illinois Urbana-Champaign</dt><dd>B.S. in Statistics &amp; Computer Science, expected May 2028. GPA 3.82/4.00.</dd>
+<dt>Computer science</dt><dd>Data Structures, Computer Architecture, System Programming, Software Design Lab, Discrete Structures, Applied Machine Learning</dd>
+<dt>Statistics and math</dt><dd>Statistics and Probability I, Statistical Modeling I, Statistical Data Management, Linear Algebra, Calculus III</dd>
+<dt>Spring 2027</dt><dd>Intro to Generative AI, Numerical Methods I, Statistics and Probability II</dd>
+<dt>Tools</dt><dd>Python, Java, SQL, C++, C, R, Pandas, NumPy, scikit-learn, FastAPI, OpenCV, OpenAI API, Git, Linux, Supabase, Vercel</dd>
+</dl>
 </section>
-
-<section class="school"><div class="w">
-  <div class="t">
-    <h2>Research and campus jobs</h2>
-    <p>I help Prof. Daniel J. Eck with <a href="https://eckeraadjustment.web.illinois.edu/">Era-Adjusted Baseball Statistics</a>: shared leaderboard links, player pages, and player cards. Since October 2026.</p>
-    <p>At the Illinois State Water Survey I write SQL and cleaning scripts to merge two big hydrogeology datasets. Since September 2026.</p>
-    <p>In spring 2025 I organized 400+ annotated videos for <a href="https://yuqunw.github.io/SceneDiff">SceneDiff</a> and came up with the object labeling rules the team used. The ECCV 2026 paper thanks me for it.</p>
-    <p>I was also a course assistant for CS 124, helping students with Java. And in 2023 I wrote a paper on my own, comparing random forest and logistic regression on facial measurements, that got into EMIS 2023.</p>
-  </div>
-  <div class="t">
-    <h2>School</h2>
-    <p>B.S. in Statistics &amp; Computer Science at UIUC, graduating May 2028. GPA 3.82/4.00.</p>
-    <p>So far: data structures, computer architecture, system programming, applied machine learning, statistical modeling, statistical data management, probability, linear algebra.</p>
-    <p>Spring 2027: generative AI, numerical methods, more probability.</p>
-    <p class="soft">I use Python, SQL, Java, C, C++, and R, plus pandas, NumPy, scikit-learn, FastAPI, OpenCV, Supabase, Vercel, Git, and Linux.</p>
-  </div>
-</div></section>
 </main>
-
-<footer class="w end"><p>If you're hiring, or you just want to talk about power banks or old Carhartt, write to me at <a href="mailto:haoqingwang037@gmail.com">haoqingwang037@gmail.com</a>.</p></footer>
-
+</div>
 <script>{
 const $=id=>document.getElementById(id), calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const A='#15181a', B='#2a63ad', TAU=Math.PI*2;
+const A='#0d2344', B='#2f7bf0', TAU=Math.PI*2;
 
 /* Demo swing in 3D. x: toward the target, y: up, z: toward the ball.
    Keyframes: [time, hand angle, hand reach, club angle, shoulder turn, hip turn, hip shift], degrees */
@@ -172,8 +129,8 @@ const BONES=[['L','R',1],['L','hl',1],['R','hr',1],['hl','hr',1],['L','eL',1.25]
 const scene=(g,X0,Y,S,t,yaw,pitch,gap=0)=>{let X=X0;const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
   const pr=q=>{const x=q[0]*cy+(q[2]-.15)*sy,z=-q[0]*sy+(q[2]-.15)*cy,y=q[1]-.9,z2=z*cp+y*sp,k=6/(6-z2);return[X+x*S*k,Y-(y*cp-z*sp)*S*k,z2,k]};
   g.lineCap=g.lineJoin='round';
-  for(const side of gap?[-1,1]:[0]){X=X0+side*gap*S;for(const r of[.45,.9,1.35]){g.beginPath();for(let i=0;i<=48;i++){const p=pr([Math.cos(i/24*Math.PI)*r,0,.15+Math.sin(i/24*Math.PI)*r]);g[i?'lineTo':'moveTo'](p[0],p[1])}if(r===1.35){g.fillStyle='#c3c7be';g.fill()}g.strokeStyle='#aeb3a8';g.lineWidth=1;g.stroke()}
-  {const a=pr([-1.22,0,.72]),b=pr([1.22,0,.72]);g.strokeStyle='#8d9388';g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()}}
+  for(const side of gap?[-1,1]:[0]){X=X0+side*gap*S;for(const r of[.45,.9,1.35]){g.beginPath();for(let i=0;i<=48;i++){const p=pr([Math.cos(i/24*Math.PI)*r,0,.15+Math.sin(i/24*Math.PI)*r]);g[i?'lineTo':'moveTo'](p[0],p[1])}if(r===1.35){g.fillStyle='#eef2f8';g.fill()}g.strokeStyle='#cfd9e8';g.lineWidth=1;g.stroke()}
+  {const a=pr([-1.22,0,.72]),b=pr([1.22,0,.72]);g.strokeStyle='#a9b8ce';g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()}}
   const items=[];
   [[1,B],[0,A]].forEach(([j,col])=>{const p=pick(j,t);X=X0+(j?1:-1)*gap*S;
     g.strokeStyle='#0002';for(const[a,b]of BONES){const u=pr([p[a][0],0,p[a][2]]),v=pr([p[b][0],0,p[b][2]]);g.lineWidth=S*.02;g.beginPath();g.moveTo(u[0],u[1]);g.lineTo(v[0],v[1]);g.stroke()}
@@ -183,8 +140,8 @@ const scene=(g,X0,Y,S,t,yaw,pitch,gap=0)=>{let X=X0;const cy=Math.cos(yaw),sy=Ma
     g.globalAlpha=1;g.lineCap='round';
     for(const[a,b,w]of BONES){const u=pr(p[a]),v=pr(p[b]);items.push([(u[2]+v[2])/2,()=>{g.lineWidth=S*.026*w*(u[3]+v[3])/2;g.strokeStyle=col;g.beginPath();g.moveTo(u[0],u[1]);g.lineTo(v[0],v[1]);g.stroke()}])}
     for(const a of JOINTS){const u=pr(p[a]);items.push([u[2]+.01,()=>{g.fillStyle=col;g.beginPath();g.arc(u[0],u[1],S*.026*u[3],0,TAU);g.fill()}])}
-    const c=pr(p.club),h=pr(p.head);items.push([c[2],()=>{g.fillStyle=col;g.beginPath();g.arc(c[0],c[1],S*.032*c[3],0,TAU);g.fill()}],[h[2],()=>{g.fillStyle='#d3d6cf';g.strokeStyle=col;g.lineWidth=S*.026;g.beginPath();g.arc(h[0],h[1],S*.105*h[3],0,TAU);g.fill();g.stroke()}])});
-  for(const side of gap?[-1,1]:[0]){X=X0+side*gap*S;const f=Math.max(0,(t-(side>0?.62:.6))/.2);if(f<1){const b=pr([.03+f*5,.03+f*2.2-f*f*.5,.72]);items.push([b[2],()=>{g.fillStyle='#fff';g.beginPath();g.arc(b[0],b[1],S*.03*b[3],0,TAU);g.fill()}])}}
+    const c=pr(p.club),h=pr(p.head);items.push([c[2],()=>{g.fillStyle=col;g.beginPath();g.arc(c[0],c[1],S*.032*c[3],0,TAU);g.fill()}],[h[2],()=>{g.fillStyle='#fff';g.strokeStyle=col;g.lineWidth=S*.026;g.beginPath();g.arc(h[0],h[1],S*.105*h[3],0,TAU);g.fill();g.stroke()}])});
+  for(const side of gap?[-1,1]:[0]){X=X0+side*gap*S;const f=Math.max(0,(t-(side>0?.62:.6))/.2);if(f<1){const b=pr([.03+f*5,.03+f*2.2-f*f*.5,.72]);items.push([b[2],()=>{g.fillStyle='#0d2344';g.beginPath();g.arc(b[0],b[1],S*.03*b[3],0,TAU);g.fill()}])}}
   items.sort((a,b)=>a[0]-b[0]).forEach(i=>i[1]())};
 
 const cam={y:-.5,p:.18,ty:null,tp:.18,g:1.25,tg:1.25};
@@ -211,6 +168,7 @@ let pos=.1;const loop=n=>{const dt=Math.min(.05,(n-last)/1000);last=n;
     drawLab()}
   if(!calm||run)requestAnimationFrame(loop)};let hold=0;
 if(!calm)requestAnimationFrame(loop);
+$('swing').addEventListener('toggle',()=>{if($('swing').open){if(!calm){sl.value=100;setRun(true)}drawLab()}});
 }</script>
 </body>
 </html>
